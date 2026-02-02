@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI & ML TechFest 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Custom CSS -->
+<style>
+  html { scroll-behavior: smooth; }
+
+  .fade {
+    animation: fadeUp 1s ease forwards;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .card-hover:hover {
+    transform: translateY(-10px) scale(1.03);
+    transition: 0.4s;
+  }
+
+  .glow:hover {
+    box-shadow: 0 0 25px rgba(34,211,238,0.8);
+  }
+
+  .input-focus:focus {
+    outline: none;
+    border-color: #06b6d4;
+    box-shadow: 0 0 10px rgba(6,182,212,0.6);
+  }
+</style>
+</head>
+
+<body class="bg-slate-950 text-white font-sans">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-slate-900 z-50 shadow-lg">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-cyan-400">AI-ML TechFest</h1>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-6">
+      <a href="#about" class="hover:text-cyan-400">About</a>
+      <a href="#events" class="hover:text-cyan-400">Events</a>
+      <a href="#schedule" class="hover:text-cyan-400">Schedule</a>
+      <a href="#register" class="hover:text-cyan-400">Register</a>
+    </div>
+
+    <!-- Hamburger -->
+    <button id="menuBtn" class="md:hidden text-3xl text-cyan-400">
+      ☰
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden bg-slate-800 md:hidden">
+    <a href="#about" class="block px-6 py-3 hover:bg-slate-700">About</a>
+    <a href="#events" class="block px-6 py-3 hover:bg-slate-700">Events</a>
+    <a href="#schedule" class="block px-6 py-3 hover:bg-slate-700">Schedule</a>
+    <a href="#register" class="block px-6 py-3 hover:bg-slate-700">Register</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center bg-gradient-to-br from-indigo-700 via-purple-700 to-pink-600">
+  <div class="text-center px-6 fade">
+    <h2 class="text-5xl md:text-6xl font-extrabold mb-6">
+      AI & ML TechFest 2026
+    </h2>
+    <p class="text-xl mb-4">
+      A Two-Day Journey into Artificial Intelligence
+    </p>
+    <p class="mb-8 text-lg">
+      Learn • Build • Train • Deploy Intelligent Systems
+    </p>
+    <a href="#register" class="bg-white text-indigo-700 px-8 py-4 rounded-full font-semibold glow">
+      Register Now
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 bg-slate-900">
+  <div class="max-w-6xl mx-auto px-6 fade">
+    <h3 class="text-4xl font-bold text-center text-cyan-400 mb-6">
+      About the Event
+    </h3>
+    <p class="text-lg text-slate-300 text-center leading-relaxed">
+      AI-ML TechFest 2026 is a two-day national-level college event focused on
+      Artificial Intelligence, Machine Learning, and Deep Learning. The event
+      blends theory with practical exposure through workshops, hackathons, and
+      project-based learning sessions.
+    </p>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events" class="py-20 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-6 fade">
+    <h3 class="text-4xl font-bold text-center text-cyan-400 mb-12">
+      Event Tracks
+    </h3>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <div class="bg-gradient-to-br from-cyan-600 to-blue-700 p-6 rounded-xl card-hover">
+        <h4 class="text-2xl font-bold mb-3">🤖 AI Fundamentals Workshop</h4>
+        <p class="text-sm mb-4">
+          Introduction to AI concepts, intelligent agents, search techniques,
+          and real-world AI applications.
+        </p>
+        <ul class="text-sm list-disc pl-4 space-y-1">
+          <li>AI problem solving</li>
+          <li>Expert systems</li>
+          <li>Ethics in AI</li>
+        </ul>
+      </div>
+
+      <div class="bg-gradient-to-br from-purple-600 to-indigo-700 p-6 rounded-xl card-hover">
+        <h4 class="text-2xl font-bold mb-3">📊 ML Hackathon</h4>
+        <p class="text-sm mb-4">
+          Build and evaluate machine learning models using real datasets and
+          Python libraries.
+        </p>
+        <ul class="text-sm list-disc pl-4 space-y-1">
+          <li>Regression & classification</li>
+          <li>Model evaluation</li>
+          <li>Feature engineering</li>
+        </ul>
+      </div>
+
+      <div class="bg-gradient-to-br from-pink-600 to-rose-700 p-6 rounded-xl card-hover">
+        <h4 class="text-2xl font-bold mb-3">🧠 Deep Learning Bootcamp</h4>
+        <p class="text-sm mb-4">
+          Advanced session on neural networks and deep learning models used in
+          modern AI systems.
+        </p>
+        <ul class="text-sm list-disc pl-4 space-y-1">
+          <li>CNN & RNN</li>
+          <li>AI model training</li>
+          <li>Deployment basics</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TWO DAY SCHEDULE -->
+<section id="schedule" class="py-20 bg-slate-900">
+  <div class="max-w-6xl mx-auto px-6 fade">
+    <h3 class="text-4xl font-bold text-center text-cyan-400 mb-10">
+      Two-Day Schedule
+    </h3>
+
+    <!-- Day 1 -->
+    <h4 class="text-2xl font-semibold mb-4 text-indigo-400">Day 1 – AI & ML Foundations</h4>
+    <div class="space-y-4 mb-10">
+      <div class="bg-slate-800 p-5 rounded flex justify-between">
+        <span>09:00 AM</span>
+        <span>Inauguration & AI Keynote</span>
+      </div>
+      <div class="bg-slate-800 p-5 rounded flex justify-between">
+        <span>10:30 AM</span>
+        <span>AI Fundamentals Workshop</span>
+      </div>
+      <div class="bg-slate-800 p-5 rounded flex justify-between">
+        <span>02:00 PM</span>
+        <span>Hands-on ML Lab</span>
+      </div>
+    </div>
+
+    <!-- Day 2 -->
+    <h4 class="text-2xl font-semibold mb-4 text-pink-400">Day 2 – Advanced AI & Competition</h4>
+    <div class="space-y-4">
+      <div class="bg-slate-800 p-5 rounded flex justify-between">
+        <span>09:30 AM</span>
+        <span>Deep Learning Bootcamp</span>
+      </div>
+      <div class="bg-slate-800 p-5 rounded flex justify-between">
+        <span>01:00 PM</span>
+        <span>ML Hackathon</span>
+      </div>
+      <div class="bg-slate-800 p-5 rounded flex justify-between">
+        <span>04:30 PM</span>
+        <span>Results & Prize Distribution</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section id="register" class="py-20 bg-gradient-to-r from-indigo-600 to-cyan-600">
+  <div class="max-w-4xl mx-auto px-6 fade">
+    <h3 class="text-4xl font-bold text-center mb-8">
+      Register Now
+    </h3>
+
+    <form id="form" class="bg-white text-black p-8 rounded-xl space-y-6">
+      <input type="text" placeholder="Full Name" required class="w-full p-3 border rounded input-focus">
+      <input type="email" placeholder="Email Address" required class="w-full p-3 border rounded input-focus">
+      <input type="text" placeholder="College Name" required class="w-full p-3 border rounded input-focus">
+
+      <select class="w-full p-3 border rounded input-focus">
+        <option>Select Event Track</option>
+        <option>AI Workshop</option>
+        <option>ML Hackathon</option>
+        <option>Deep Learning Bootcamp</option>
+      </select>
+
+      <button class="w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700">
+        Submit Registration
+      </button>
+
+      <p id="success" class="hidden text-green-600 text-center font-semibold">
+        Registration Successful!
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 py-6 text-center text-slate-400">
+  © 2026 AI-ML TechFest | HTML • Tailwind CSS • JavaScript
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const form = document.getElementById("form");
+  const success = document.getElementById("success");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    success.classList.remove("hidden");
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
